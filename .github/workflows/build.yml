@@ -14,7 +14,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
       - name: Restore binary files stored as text
         run: |
           base64 -d ci/gradle-wrapper.jar.b64 > gradle/wrapper/gradle-wrapper.jar
